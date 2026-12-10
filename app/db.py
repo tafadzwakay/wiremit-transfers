@@ -1,3 +1,5 @@
+# Step 2: database connection (reads DATABASE_URL from the environment)
+
 import os
 
 import psycopg

@@ -1,4 +1,4 @@
--- Wiremit transfers service: database schema and sample data (PostgreSQL)
+-- Step 1: database schema and sample data (PostgreSQL)
 
 DROP TABLE IF EXISTS transfers;
 DROP TABLE IF EXISTS recipients;
